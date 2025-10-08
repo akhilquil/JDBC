@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Media Screen</title>
+        <style>
+        div{
+            background-color: aquamarine;
+            margin:200px;
+            text-align: center;
+            padding: 200px 70px;
+            animation: abhi 4s;
+        }
+        div:hover{
+            width: 70px;
+        }
+        @media screen and (min-width: 400px) {
+            body {
+                background-color: lightgreen;
+            }
+        }
+
+        @media screen and (min-width: 800px) {
+            body {
+                background-color: lavender;
+            }
+        }
+        @keyframes abhi {
+  0%   {background-color: red;}
+  25%  {background-color: orange;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
+    </style>
+    </head>
+    <body>
+        <div>Hello World</div>
+
+    </body>
+</html>

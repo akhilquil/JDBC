@@ -1,0 +1,108 @@
+/* home.css */
+
+/* Reset some default margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* Body background and basic font */
+body {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Header styles */
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 11px;
+  background-color: white;
+  border-bottom: 2px solid #007bff;
+}
+
+header img {
+  width: 60px;
+  height: auto;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #007bff;
+  flex-grow: 1;
+}
+
+header input[type="search"] {
+  padding: 5px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Label for search */
+header label {
+  margin-left: 1px;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Navigation bar */
+nav.bar {
+  background-color: #007bff;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px 0;
+}
+
+nav.bar a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav.bar a:hover {
+  color: #ffdd57;
+}
+
+/* Banner styles */
+.banner {
+  margin: 40px auto;
+  background-image: url('FreeLOGO.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  height: 600px;
+  width: 90%;
+  max-width: 900px;
+  justify-content: center;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background-color: white; /* fallback */
+}
+
+/* Shop Now button inside banner */
+.banner a input[type="button"] {
+  padding: 10px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  align-items: first baseline;
+  color: white;
+  background-color: #007bff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.banner a input[type="button"]:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,24 @@
+<form id="regForm">
+  <input id="username" placeholder="Username" /><br/>
+  <input id="email" placeholder="Email" /><br/>
+  <input id="password" type="password" placeholder="Password" /><br/>
+  <button type="submit">Register</button>
+</form>
+
+<script>
+document.getElementById('regForm').onsubmit = function(e) {
+  e.preventDefault();
+
+  const user = {
+    username: this.username.value.trim(),
+    email: this.email.value.trim(),
+    password: this.password.value
+  };
+
+  if (user.username.length < 3) return alert('Username at least 3 chars');
+  if (!user.email.includes('@')) return alert('Invalid email');
+  if (user.password.length < 6) return alert('Password min 6 chars');
+
+  alert('Registration successful!');
+}
+</script>

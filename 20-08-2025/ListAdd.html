@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ListAdd</title>
+    </head>
+    <body>
+        <ul id="list">
+            <li>100</li>
+            <li>hello</li>
+            <li>hi</li>
+            <li>kilo</li>
+            <li>2000</li>
+        </ul>
+        <label for="val">Enter Value:</label>
+        <input type="text" id="val"><br><br>
+        <button onclick="addItem()">Add Item</button>
+        <button onclick="RemoveItem()">Remove Item</button>
+        <script>
+        function addItem(){
+            let a=document.createElement("li")
+            let b=document.createElement("button")
+            b.innerText="delete"
+            a.innerText=document.getElementById("val").value;
+            let p=document.getElementById("list").appendChild(a)
+            b.addEventListener(onclick=RemoveItem())
+            document.getElementById("list").appendChild(b)
+            
+
+        }
+        function RemoveItem(){
+            let p=document.getElementById("list")
+            p.removeChild(p.childNodes[2])
+        }
+    </script>
+
+    </body>
+</html>

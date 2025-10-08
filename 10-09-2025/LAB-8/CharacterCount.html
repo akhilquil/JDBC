@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character count</title>
+</head>
+<body>
+    <label for="t1">Enter Value: </label>
+    <input type="text" id="t1">
+    <button onclick="genA()">Generate</button>
+    <br><br>
+    <label for="ct">Char count: </label>
+    <input type="text" id="ct">
+    <script>
+        function genA(){
+        let k=document.getElementById("t1")
+        let r=k.value
+        document.getElementById("ct").value=r.length
+        }
+    </script>
+</body>
+</html>

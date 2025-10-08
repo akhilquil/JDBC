@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Mouse</title>
+</head>
+<body>
+    <div class="container">
+        <img src="img1.png" onmouseover="changeImg()" alt="img1" id="img1" width="100 px">
+    </div>
+    <script>
+        function changeImg(){
+            let k=document.getElementById("img1")
+            k.src="img2.png"
+        }
+    </script>
+    
+</body>
+</html>

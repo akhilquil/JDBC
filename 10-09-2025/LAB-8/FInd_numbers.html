@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Numbers</title>
+</head>
+<body>
+    <label for="txt">Enter SomeThing: </label>
+    <input type="text" id="txt">
+    <button onclick="find()">Generate</button>
+    <br><br>
+    <label for="res">Numbers are: </label>
+    <input type="text" id="res">
+    <script>
+        function find(){
+        const t=document.getElementById("txt")
+        let b=""
+        let a=t.value
+        for(i=0;i<a.length;i++){
+            if(/\d/.test(a[i])){
+                b+=a[i]+",";
+            }
+        }
+        document.getElementById("res").value=b
+    }
+    </script>
+</body>
+</html>

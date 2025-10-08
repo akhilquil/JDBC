@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+</head>
+<body>
+    <label for="input">Enter Value:</label>
+    <input type="text" id="input">
+    <button onclick="sinfunc()">sin</button>
+    <button onclick="cosfunc()">cos</button>
+    <button onclick="tanfunc()">tan</button>
+    <label for="output">The output is:</label>
+    <input type="text" id="output">
+    <script>
+        function sinfunc(){
+            let n=document.getElementById("input").value
+            let res=Math.sin(n*(Math.PI)/180)
+            document.getElementById("output").value=res
+        }
+        function cosfunc(){
+            let n=document.getElementById("input").value
+            let res=Math.cos(n*(Math.PI)/180)
+            document.getElementById("output").value=res
+        }
+        function tanfunc(){
+            let n=document.getElementById("input").value
+            let res=Math.tan(n*(Math.PI)/180)
+            document.getElementById("output").value=res
+        }
+    </script>
+</body>
+</html>
